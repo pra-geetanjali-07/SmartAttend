@@ -1,0 +1,4 @@
+smartattend_web.db
+.env
+__pycache__/
+*.pyc
